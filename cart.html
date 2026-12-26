@@ -1,67 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shopping Cart - Foodie Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header>
     <h1>🍔 FOODIE HUB</h1>
     <h2>My Shopping Cart</h2>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="menu.html">Menu</a>
-        <a href="login.html">Login</a>
-    </nav>
 </header>
 
 <section>
-    <h2>Your Selected Food</h2>
+    <h2>Select Your Food</h2>
 
-    <form action="/cgi-bin/order.cgi" method="POST">
+    <form action="checkout.html" method="GET">
 
-        <p>Select Food:</p>
-
+        <label>Select Food:</label>
         <select name="food_id" required>
             <option value="">Choose Food</option>
-            <option value="1">Pizza - ₹199</option>
-            <option value="2">Burger - ₹99</option>
-            <option value="3">Chicken Biryani - ₹249</option>
-            <option value="4">Noodles - ₹149</option>
+            <option value="1">Pizza - Rs. 199</option>
+            <option value="2">Burger - Rs. 99</option>
+            <option value="3">Chicken Biryani - Rs. 249</option>
+            <option value="4">Noodles - Rs. 149</option>
         </select>
 
         <br><br>
 
-        <p>Enter Quantity:</p>
-
-        <input type="number"
-               name="quantity"
-               min="1"
-               max="20"
-               value="1"
-               required>
+        <label>Quantity:</label>
+        <input type="number" name="quantity"
+               min="1" max="20" value="1" required>
 
         <br><br>
 
-        <button type="submit">
-            Proceed to Checkout
-        </button>
+        <button type="submit">Proceed to Checkout</button>
 
     </form>
 
-    <br>
-    <a href="menu.html">Continue Shopping</a>
+    <p><a href="menu.html">Back to Menu</a></p>
+    <p><a href="index.html">Home</a></p>
 
 </section>
-
-<footer>
-    <p>© 2026 Foodie Hub. All Rights Reserved.</p>
-</footer>
 
 </body>
 </html>
