@@ -1,63 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkout - Foodie Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header>
     <h1>🍔 FOODIE HUB</h1>
-    <h2>Complete Your Order</h2>
+    <h2>Checkout</h2>
 </header>
 
 <section>
-
-    <h2>Delivery Details</h2>
+    <h2>Complete Your Order</h2>
 
     <form action="/cgi-bin/order.cgi" method="POST">
 
-        <p>Customer Name</p>
+        <label>Customer Name:</label>
         <input type="text" name="customer_name"
                placeholder="Enter your name" required>
 
-        <p>Mobile Number</p>
-        <input type="tel" name="phone"
-               pattern="[0-9]{10}"
-               placeholder="10 digit mobile number" required>
+        <br><br>
 
-        <p>Delivery Address</p>
+        <label>Mobile Number:</label>
+        <input type="tel" name="phone"
+               placeholder="Enter mobile number" required>
+
+        <br><br>
+
+        <label>Delivery Address:</label>
         <textarea name="address"
-                  placeholder="Enter full delivery address"
+                  placeholder="Enter full address"
                   required></textarea>
 
-        <p>Select Payment Method</p>
+        <br><br>
 
+        <label>Select Payment Method:</label>
         <select name="payment_method" required>
             <option value="">Choose Payment</option>
-            <option value="COD">Cash on Delivery</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
             <option value="UPI">UPI</option>
         </select>
 
         <br><br>
 
-        <button type="submit">
-            CONFIRM ORDER
-        </button>
+        <button type="submit">Place Order</button>
 
     </form>
 
-    <br>
-    <a href="cart.html">Back to Cart</a>
+    <p><a href="cart.html">Back to Cart</a></p>
+    <p><a href="index.html">Home</a></p>
 
 </section>
-
-<footer>
-    <p>© 2026 Foodie Hub. All Rights Reserved.</p>
-</footer>
 
 </body>
 </html>
