@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Foodie Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>FOODIE HUB 🍔</h1>
+    <h2>Create Your Account</h2>
+</header>
+
+<section>
+    <form action="/cgi-bin/register.cgi" method="POST">
+
+        <h2>Customer Registration</h2>
+
+        <p>Full Name</p>
+        <input type="text" name="name" required>
+
+        <p>Email Address</p>
+        <input type="email" name="email" required>
+
+        <p>Mobile Number</p>
+        <input type="tel" name="phone" required>
+
+        <p>Password</p>
+        <input type="password" name="password" required>
+
+        <br><br>
+        <button type="submit">Register Now</button>
+
+    </form>
+
+    <p>Already have an account?</p>
+    <a href="login.html">Login Here</a>
+
+</section>
+
+</body>
+</html>
