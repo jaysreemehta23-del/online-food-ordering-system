@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Foodie Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍔 FOODIE HUB</h1>
+    <h2>Complete Your Order</h2>
+</header>
+
+<section>
+
+    <h2>Delivery Details</h2>
+
+    <form action="/cgi-bin/order.cgi" method="POST">
+
+        <p>Customer Name</p>
+        <input type="text" name="customer_name"
+               placeholder="Enter your name" required>
+
+        <p>Mobile Number</p>
+        <input type="tel" name="phone"
+               pattern="[0-9]{10}"
+               placeholder="10 digit mobile number" required>
+
+        <p>Delivery Address</p>
+        <textarea name="address"
+                  placeholder="Enter full delivery address"
+                  required></textarea>
+
+        <p>Select Payment Method</p>
+
+        <select name="payment_method" required>
+            <option value="">Choose Payment</option>
+            <option value="COD">Cash on Delivery</option>
+            <option value="UPI">UPI</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">
+            CONFIRM ORDER
+        </button>
+
+    </form>
+
+    <br>
+    <a href="cart.html">Back to Cart</a>
+
+</section>
+
+<footer>
+    <p>© 2026 Foodie Hub. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
